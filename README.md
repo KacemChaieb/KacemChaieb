@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **www.linkedin.com/in/kacem-chaieb**
 
-- 📄 Know about my experiences [I’m a computer science student passionate about learning, creating, and solving problems with technology. My journey started in applied mathematics, and today I’m working toward becoming an engineer specializing in machine learning and advanced computer science.](I’m a computer science student passionate about learning, creating, and solving problems with technology. My journey started in applied mathematics, and today I’m working toward becoming an engineer specializing in machine learning and advanced computer science.)
+- 📄 I’m a computer science student passionate about learning, creating, and solving problems with technology. My journey started in applied mathematics, and today I’m working toward becoming an engineer specializing in machine learning and advanced computer science.
 
 - ⚡ Fun fact **I believe that a good playlist can fix almost any bug, especially house music**
 
